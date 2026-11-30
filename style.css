@@ -1,0 +1,380 @@
+/* Variáveis de cores para o tema claro (sala de aula iluminada) */
+:root {
+  --cor-fundo: #fdf2f8;
+  --cor-cartao: #ffffff;
+  --cor-lousa: #1e3a34;
+  --cor-lousa-borda: #b45309;
+  --cor-texto: #1f2937;
+  --cor-texto-suave: #4b5563;
+  --cor-rosa-principal: #ec4899;
+  --cor-rosa-escuro: #be185d;
+  --cor-rosa-claro: #fbcfe8;
+  --cor-borda: #f3e8ff;
+  --cor-acerto: #16a34a;
+  --cor-erro: #dc2626;
+  --sombra: 0 8px 20px rgba(190, 24, 93, 0.12);
+}
+
+/* Variáveis de cores para o tema escuro (lousa noturna) */
+[data-theme="dark"] {
+  --cor-fundo: #18121e;
+  --cor-cartao: #261c30;
+  --cor-lousa: #112622;
+  --cor-lousa-borda: #92400e;
+  --cor-texto: #f9fafb;
+  --cor-texto-suave: #d1d5db;
+  --cor-rosa-principal: #f472b6;
+  --cor-rosa-escuro: #db2777;
+  --cor-rosa-claro: #4c1d3d;
+  --cor-borda: #3b2d4a;
+  --cor-acerto: #22c55e;
+  --cor-erro: #f87171;
+  --sombra: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+}
+
+.container {
+  width: 100%;
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Cabeçalho */
+.cabecalho {
+  background-color: var(--cor-cartao);
+  border: 2px solid var(--cor-rosa-claro);
+  border-radius: 16px;
+  padding: 12px 16px;
+  box-shadow: var(--sombra);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.etiqueta-disciplina {
+  display: inline-block;
+  background-color: var(--cor-rosa-claro);
+  color: var(--cor-rosa-escuro);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 999px;
+  margin-bottom: 4px;
+}
+
+[data-theme="dark"] .etiqueta-disciplina {
+  color: #fbcfe8;
+}
+
+.titulo-area h1 {
+  font-size: 1.35rem;
+  color: var(--cor-rosa-principal);
+}
+
+.status-barra {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.status-item {
+  background-color: var(--cor-fundo);
+  padding: 6px 10px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 68px;
+}
+
+.status-item .rotulo {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--cor-texto-suave);
+}
+
+.status-item strong {
+  font-size: 0.95rem;
+}
+
+/* Botões (todos com no mínimo 44px de altura/largura para toque fácil) */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  transition: transform 0.12s ease, background-color 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.btn-principal {
+  background-color: var(--cor-rosa-principal);
+  color: #ffffff;
+  font-size: 1.05rem;
+  padding: 12px 24px;
+  width: 100%;
+  max-width: 280px;
+  margin-top: 8px;
+}
+
+.btn-principal:hover {
+  background-color: var(--cor-rosa-escuro);
+}
+
+.btn-secundario {
+  background-color: var(--cor-rosa-claro);
+  color: var(--cor-rosa-escuro);
+  padding: 8px 12px;
+  font-size: 0.85rem;
+}
+
+[data-theme="dark"] .btn-secundario {
+  color: #fbcfe8;
+}
+
+/* Telas de início e fim */
+.painel-central {
+  background-color: var(--cor-cartao);
+  border: 2px solid var(--cor-rosa-claro);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--sombra);
+  text-align: center;
+}
+
+.lousa-boas-vindas h2 {
+  color: var(--cor-rosa-principal);
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+}
+
+.regras-rapidas {
+  list-style: none;
+  text-align: left;
+  background-color: var(--cor-fundo);
+  padding: 14px;
+  border-radius: 12px;
+  margin: 14px auto;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+/* Área do tabuleiro estilo quadro de sala de aula */
+.area-jogo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.instrucao-topo {
+  background-color: var(--cor-cartao);
+  border-left: 5px solid var(--cor-rosa-principal);
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  box-shadow: var(--sombra);
+}
+
+.quadro-jogo {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  background-color: var(--cor-lousa);
+  border: 6px solid var(--cor-lousa-borda);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--sombra);
+}
+
+.grade-colunas {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.coluna-guia {
+  border-right: 1px dashed rgba(255, 255, 255, 0.16);
+}
+
+.coluna-guia:last-child {
+  border-right: none;
+}
+
+/* Bloco colorido que cai */
+.bloco-caindo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 25%;
+  height: 58px;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: left 0.12s ease;
+}
+
+.bloco-texto {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.75);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+  text-align: center;
+  padding: 2px;
+}
+
+/* Bases fixas na parte de baixo da lousa */
+.bases-encaixe {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  padding: 6px;
+  background-color: rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+.base-item {
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: #ffffff;
+  border: 2px dashed rgba(255, 255, 255, 0.85);
+}
+
+/* Cores dos blocos (com destaque para o rosa e tons vibrantes) */
+.cor-rosa { background-color: #ec4899; }
+.cor-azul { background-color: #3b82f6; }
+.cor-verde { background-color: #10b981; }
+.cor-roxo { background-color: #8b5cf6; }
+
+/* Caixa de explicação após cada jogada */
+.feedback-box {
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-align: center;
+  color: #ffffff;
+}
+
+.feedback-acerto {
+  background-color: var(--cor-acerto);
+}
+
+.feedback-erro {
+  background-color: var(--cor-erro);
+}
+
+/* Controles inferiores */
+.controles-jogo {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 10px;
+}
+
+.btn-controle {
+  background-color: var(--cor-cartao);
+  color: var(--cor-texto);
+  border: 2px solid var(--cor-rosa-principal);
+  min-height: 52px;
+  font-size: 0.95rem;
+}
+
+.btn-controle:hover {
+  background-color: var(--cor-rosa-claro);
+}
+
+.btn-destaque {
+  background-color: var(--cor-rosa-principal);
+  color: #ffffff;
+}
+
+.btn-destaque:hover {
+  background-color: var(--cor-rosa-escuro);
+}
+
+/* Placar final */
+.placar-final {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.placar-final div {
+  background-color: var(--cor-fundo);
+  padding: 12px 20px;
+  border-radius: 12px;
+  min-width: 120px;
+}
+
+.placar-final span {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--cor-texto-suave);
+}
+
+.placar-final strong {
+  font-size: 1.4rem;
+  color: var(--cor-rosa-principal);
+}
+
+.oculto {
+  display: none !important;
+}
+
+/* Respeita a preferência do aparelho por menos animação */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

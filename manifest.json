@@ -1,0 +1,16 @@
+{
+  "slug": "blocos-matematicos",
+  "title": "Blocos Matemáticos",
+  "author": "Yuri",
+  "authorClass": "8º ano",
+  "discipline": "Matemática",
+  "grades": ["8º ano"],
+  "tags": ["matemática", "expressões numéricas", "blocos", "lógica", "cálculo mental"],
+  "description": "Calcule o resultado das expressões numéricas nos blocos coloridos e encaixe cada peça na base correspondente na lousa antes que ela chegue ao fundo.",
+  "instructions": "Use as setas do teclado (esquerda e direita) ou os botões na tela para mover o bloco colorido até a coluna com o resultado igual. Aperte para baixo ou Encaixar para soltar rápido. Você tem 3 corações para completar as 7 rodadas!",
+  "duration": "2-4 min",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "cover": "cover.svg",
+  "createdAt": "2026-11-30"
+}

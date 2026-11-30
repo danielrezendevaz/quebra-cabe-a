@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blocos Matemáticos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container" id="app">
+    <!-- Cabeçalho estilo lousa escolar -->
+    <header class="cabecalho">
+      <div class="titulo-area">
+        <span class="etiqueta-disciplina">Matemática • 8º Ano</span>
+        <h1>Blocos Matemáticos</h1>
+      </div>
+
+      <div class="status-barra" aria-label="Status do jogo">
+        <div class="status-item">
+          <span class="rotulo">Rodada</span>
+          <strong id="texto-rodada">1 / 7</strong>
+        </div>
+        <div class="status-item">
+          <span class="rotulo">Pontos</span>
+          <strong id="texto-pontos">0</strong>
+        </div>
+        <div class="status-item">
+          <span class="rotulo">Vidas</span>
+          <strong id="texto-vidas" aria-label="3 vidas">❤️❤️❤️</strong>
+        </div>
+        <button type="button" id="btn-tema" class="btn-secundario" aria-label="Alternar tema claro e escuro">
+          🌓 Tema
+        </button>
+      </div>
+    </header>
+
+    <!-- Tela inicial de instruções -->
+    <section id="tela-inicio" class="painel-central">
+      <div class="lousa-boas-vindas">
+        <h2>Como Jogar</h2>
+        <p>
+          Um bloco colorido com uma conta vai cair do topo da lousa.
+          Mova o bloco para a <strong>coluna com a cor e o resultado igual</strong> lá embaixo!
+        </p>
+        <ul class="regras-rapidas">
+          <li>🎯 São <strong>7 rodadas</strong> que ficam mais desafiadoras aos poucos.</li>
+          <li>❤️ Você começa com <strong>3 corações</strong>. Cada erro tira 1 coração.</li>
+          <li>⌨️ Use as setas do teclado ou os botões grandes na tela.</li>
+        </ul>
+        <button type="button" id="btn-comecar" class="btn-principal">
+          Começar Jogo
+        </button>
+      </div>
+    </section>
+
+    <!-- Área principal da partida -->
+    <section id="tela-jogo" class="area-jogo oculto" aria-live="polite">
+      <div class="instrucao-topo" id="dica-rodada">
+        Calcule o valor do bloco e encaixe no resultado igual!
+      </div>
+
+      <!-- Grade estilo quadro escolar onde o bloco cai -->
+      <div class="quadro-jogo" id="quadro-jogo" role="region" aria-label="Tabuleiro de blocos">
+        <!-- Colunas de fundo e bloco ativo desenhados pelo JavaScript -->
+        <div class="grade-colunas" id="grade-colunas"></div>
+        <div class="bloco-caindo" id="bloco-caindo" aria-live="assertive">
+          <span class="bloco-texto" id="bloco-texto">2 + 3</span>
+        </div>
+        <!-- Bases de encaixe na parte inferior -->
+        <div class="bases-encaixe" id="bases-encaixe"></div>
+      </div>
+
+      <!-- Mensagem educativa após cada jogada -->
+      <div id="feedback-box" class="feedback-box oculto" role="status">
+        <p id="feedback-texto"></p>
+      </div>
+
+      <!-- Controles grandes para celular e computador (mínimo 44px) -->
+      <div class="controles-jogo" aria-label="Controles de movimento">
+        <button type="button" id="btn-esquerda" class="btn-controle" aria-label="Mover para a esquerda">
+          ⬅️ Esquerda
+        </button>
+        <button type="button" id="btn-descer" class="btn-controle btn-destaque" aria-label="Encaixar bloco agora">
+          ⬇️ Encaixar
+        </button>
+        <button type="button" id="btn-direita" class="btn-controle" aria-label="Mover para a direita">
+          Direita ➡️
+        </button>
+      </div>
+    </section>
+
+    <!-- Tela final de resultados -->
+    <section id="tela-fim" class="painel-central oculto">
+      <div class="lousa-boas-vindas">
+        <h2 id="titulo-fim">Parabéns!</h2>
+        <p id="resumo-fim" class="resumo-fim"></p>
+        <div class="placar-final">
+          <div>
+            <span>Pontuação Final</span>
+            <strong id="pontos-finais">0</strong>
+          </div>
+          <div>
+            <span>Acertos</span>
+            <strong id="acertos-finais">0 / 7</strong>
+          </div>
+        </div>
+        <button type="button" id="btn-reiniciar" class="btn-principal">
+          Jogar Novamente
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
