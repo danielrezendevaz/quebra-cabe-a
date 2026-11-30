@@ -1,38 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Capa de modelo de jogo">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1120" />
-      <stop offset="1" stop-color="#1e3a8a" />
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.07" />
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  
+  <rect width="1280" height="720" fill="#fdf2f8" />
 
-  <rect width="800" height="450" fill="url(#bg)" />
-  <rect width="800" height="450" fill="url(#grid)" />
-  <circle cx="690" cy="60" r="150" fill="#3b82f6" opacity="0.2" />
+  
+  <rect x="70" y="55" width="1140" height="610" rx="28" fill="#b45309" />
+  
+  <rect x="92" y="77" width="1096" height="566" rx="18" fill="#1e3a34" />
 
-  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
-    <text x="56" y="72" fill="#93c5fd" font-size="15" font-weight="800" letter-spacing="4">JOGOS VR</text>
+  
+  <line x1="366" y1="77" x2="366" y2="643" stroke="#ffffff" stroke-opacity="0.12" stroke-width="3" stroke-dasharray="12,12" />
+  <line x1="640" y1="77" x2="640" y2="643" stroke="#ffffff" stroke-opacity="0.12" stroke-width="3" stroke-dasharray="12,12" />
+  <line x1="914" y1="77" x2="914" y2="643" stroke="#ffffff" stroke-opacity="0.12" stroke-width="3" stroke-dasharray="12,12" />
 
-    <g transform="translate(520 130)">
-      <circle cx="90" cy="90" r="86" fill="none" stroke="#334155" stroke-width="14" />
-      <circle cx="90" cy="90" r="56" fill="none" stroke="#f59e0b" stroke-width="14" />
-      <circle cx="90" cy="90" r="26" fill="#3b82f6" />
-      <circle cx="90" cy="90" r="8" fill="#ffffff" />
-    </g>
+  
+  <rect x="465" y="108" width="350" height="44" rx="22" fill="#fbcfe8" />
+  <text x="640" y="137" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="22" font-weight="bold" fill="#be185d" text-anchor="middle">
+    MATEMÁTICA • 8º ANO
+  </text>
 
-    <text x="56" y="280" fill="#ffffff" font-size="54" font-weight="900" letter-spacing="-1.5">Seu jogo aqui</text>
-    <text x="58" y="320" fill="#bfdbfe" font-size="19" font-weight="600">Copie esta pasta, troque o conteúdo e entregue.</text>
+  
+  <text x="640" y="220" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="64" font-weight="bold" fill="#f472b6" text-anchor="middle">
+    Blocos Matemáticos
+  </text>
 
-    <g transform="translate(58 352)">
-      <rect width="128" height="34" rx="17" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.2" />
-      <text x="64" y="22" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">pasta-modelo</text>
-    </g>
-    <g transform="translate(198 352)">
-      <rect width="150" height="34" rx="17" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.2" />
-      <text x="75" y="22" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">HTML + CSS + JS</text>
-    </g>
-  </g>
+  
+  <rect x="520" y="265" width="240" height="92" rx="18" fill="#ec4899" stroke="#ffffff" stroke-width="4" />
+  <text x="640" y="324" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="40" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    4 + 5
+  </text>
+
+  
+  <polygon points="640,425 615,390 665,390" fill="#fbcfe8" />
+
+  
+  <rect x="135" y="485" width="210" height="105" rx="16" fill="#3b82f6" stroke="#ffffff" stroke-width="3" stroke-dasharray="10,6" />
+  <text x="240" y="551" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="42" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+
+  <rect x="395" y="485" width="210" height="105" rx="16" fill="#10b981" stroke="#ffffff" stroke-width="3" stroke-dasharray="10,6" />
+  <text x="500" y="551" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="42" font-weight="bold" fill="#ffffff" text-anchor="middle">8</text>
+
+  <rect x="655" y="485" width="210" height="105" rx="16" fill="#ec4899" stroke="#ffffff" stroke-width="4" />
+  <text x="760" y="551" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="42" font-weight="bold" fill="#ffffff" text-anchor="middle">9</text>
+
+  <rect x="915" y="485" width="210" height="105" rx="16" fill="#8b5cf6" stroke="#ffffff" stroke-width="3" stroke-dasharray="10,6" />
+  <text x="1020" y="551" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="42" font-weight="bold" fill="#ffffff" text-anchor="middle">10</text>
 </svg>
